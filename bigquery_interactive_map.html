@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a6d5c6537ecff2fd4c64a965e9f0aed3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a6d5c6537ecff2fd4c64a965e9f0aed3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a6d5c6537ecff2fd4c64a965e9f0aed3 = L.map(
+                "map_a6d5c6537ecff2fd4c64a965e9f0aed3",
+                {
+                    center: [13.7353226, 100.56895610000001],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8ef6c06c82b2cce2c4d3d9820bb5b21a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8ef6c06c82b2cce2c4d3d9820bb5b21a.addTo(map_a6d5c6537ecff2fd4c64a965e9f0aed3);
+        
+    
+            var marker_cluster_c5a52aae061714511ae037602328985b = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_7465a98ad47ec47a062b04d101f76116 = L.marker(
+                [13.7294388, 100.575751],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_ac03d3cc02036db2e3624dd6e5b7de5c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_45133ddab7b7965b18f80ab7296d234d = $(`<div id="html_45133ddab7b7965b18f80ab7296d234d" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_ac03d3cc02036db2e3624dd6e5b7de5c.setContent(html_45133ddab7b7965b18f80ab7296d234d);
+            
+        
+
+        marker_7465a98ad47ec47a062b04d101f76116.bindPopup(popup_ac03d3cc02036db2e3624dd6e5b7de5c)
+        ;
+
+        
+    
+    
+            var marker_8f7e5179a2e92067c49b2819abe7d5a4 = L.marker(
+                [13.7299078, 100.5758615],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_4e8eddadcba76adf6b68aee21b65d461 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_072f370e6cb3ffca8752341d00591ba0 = $(`<div id="html_072f370e6cb3ffca8752341d00591ba0" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_4e8eddadcba76adf6b68aee21b65d461.setContent(html_072f370e6cb3ffca8752341d00591ba0);
+            
+        
+
+        marker_8f7e5179a2e92067c49b2819abe7d5a4.bindPopup(popup_4e8eddadcba76adf6b68aee21b65d461)
+        ;
+
+        
+    
+    
+            var marker_1a2c1072d5f10624a55ec35c23e8bbd7 = L.marker(
+                [13.7294113, 100.57593290000001],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_ce48e02659323516c049320cd9cda9f9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6b884d49ccf0bbb8c0f6bcc0bfdc69e9 = $(`<div id="html_6b884d49ccf0bbb8c0f6bcc0bfdc69e9" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_ce48e02659323516c049320cd9cda9f9.setContent(html_6b884d49ccf0bbb8c0f6bcc0bfdc69e9);
+            
+        
+
+        marker_1a2c1072d5f10624a55ec35c23e8bbd7.bindPopup(popup_ce48e02659323516c049320cd9cda9f9)
+        ;
+
+        
+    
+    
+            var marker_be52eaf2afe3f1dbf40f0238e06cbd02 = L.marker(
+                [13.7298092, 100.5760212],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_2d9c1419d9f72c827d6435c33245986b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0af557537740850e06068d4587d31f83 = $(`<div id="html_0af557537740850e06068d4587d31f83" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_2d9c1419d9f72c827d6435c33245986b.setContent(html_0af557537740850e06068d4587d31f83);
+            
+        
+
+        marker_be52eaf2afe3f1dbf40f0238e06cbd02.bindPopup(popup_2d9c1419d9f72c827d6435c33245986b)
+        ;
+
+        
+    
+    
+            var marker_ca441e27b91ebbfde897d9f774ebab0d = L.marker(
+                [13.730283400000001, 100.5761264],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_9133bccf40c7226042fc69c6ba8ccd2a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4f1d638fadae4b17d5192fdeadd54f9a = $(`<div id="html_4f1d638fadae4b17d5192fdeadd54f9a" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_9133bccf40c7226042fc69c6ba8ccd2a.setContent(html_4f1d638fadae4b17d5192fdeadd54f9a);
+            
+        
+
+        marker_ca441e27b91ebbfde897d9f774ebab0d.bindPopup(popup_9133bccf40c7226042fc69c6ba8ccd2a)
+        ;
+
+        
+    
+    
+            var marker_79d1efb8796f4ac510068da7809b8670 = L.marker(
+                [13.7316841, 100.5761769],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_ef566c7d10742729c458a0b120890f6d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_74e35f0af61a4625649950fd5b3d92ea = $(`<div id="html_74e35f0af61a4625649950fd5b3d92ea" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_ef566c7d10742729c458a0b120890f6d.setContent(html_74e35f0af61a4625649950fd5b3d92ea);
+            
+        
+
+        marker_79d1efb8796f4ac510068da7809b8670.bindPopup(popup_ef566c7d10742729c458a0b120890f6d)
+        ;
+
+        
+    
+    
+            var marker_6be06826da26cb2de1aec1a27de9544a = L.marker(
+                [13.7313789, 100.5758659],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_40c47f62a2cc216fb208215b6a1227c0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9efdb4c7074659471fc1702f9dfd521d = $(`<div id="html_9efdb4c7074659471fc1702f9dfd521d" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_40c47f62a2cc216fb208215b6a1227c0.setContent(html_9efdb4c7074659471fc1702f9dfd521d);
+            
+        
+
+        marker_6be06826da26cb2de1aec1a27de9544a.bindPopup(popup_40c47f62a2cc216fb208215b6a1227c0)
+        ;
+
+        
+    
+    
+            var marker_2a56e196d90efc05b1a8b16adb119282 = L.marker(
+                [13.729308500000002, 100.57591000000001],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_b75caed9c2bbfc3a85a2a3c12f0a855d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d8620cc5c597b505d946bf784ada090 = $(`<div id="html_2d8620cc5c597b505d946bf784ada090" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_b75caed9c2bbfc3a85a2a3c12f0a855d.setContent(html_2d8620cc5c597b505d946bf784ada090);
+            
+        
+
+        marker_2a56e196d90efc05b1a8b16adb119282.bindPopup(popup_b75caed9c2bbfc3a85a2a3c12f0a855d)
+        ;
+
+        
+    
+    
+            var marker_306e5b40f1838dd215d9ea237e1ff177 = L.marker(
+                [13.7294233, 100.5759355],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_acbe72aa222c9e11140d5a0029fde463 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d170655b1da2becefc1d44208d05760c = $(`<div id="html_d170655b1da2becefc1d44208d05760c" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> วัฒนา<br><b>ตำบล:</b> คลองตัน เหนือ</div>`)[0];
+                popup_acbe72aa222c9e11140d5a0029fde463.setContent(html_d170655b1da2becefc1d44208d05760c);
+            
+        
+
+        marker_306e5b40f1838dd215d9ea237e1ff177.bindPopup(popup_acbe72aa222c9e11140d5a0029fde463)
+        ;
+
+        
+    
+    
+            var marker_9d5b386dfa52645141e6cb9b4a3d21a7 = L.marker(
+                [13.7238541, 100.5700168],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_16a87f0a4ad139389360eeb17e09a562 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9a4a25fc42b9b74c3acdbd5b5cb84d44 = $(`<div id="html_9a4a25fc42b9b74c3acdbd5b5cb84d44" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> คลองเคย<br><b>ตำบล:</b> -</div>`)[0];
+                popup_16a87f0a4ad139389360eeb17e09a562.setContent(html_9a4a25fc42b9b74c3acdbd5b5cb84d44);
+            
+        
+
+        marker_9d5b386dfa52645141e6cb9b4a3d21a7.bindPopup(popup_16a87f0a4ad139389360eeb17e09a562)
+        ;
+
+        
+    
+    
+            var marker_c68905dc182aef8af90ed8710c4ed847 = L.marker(
+                [13.7940492, 100.504919],
+                {
+}
+            ).addTo(marker_cluster_c5a52aae061714511ae037602328985b);
+        
+    
+        var popup_37ddf43e1776f2f2501fd444a8100b38 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_78c14df7352a7cc3bd6e0739b4d007e0 = $(`<div id="html_78c14df7352a7cc3bd6e0739b4d007e0" style="width: 100.0%; height: 100.0%;"><b>จังหวัด:</b> กรุงเทพมหานคร<br><b>อำเภอ:</b> บางพลัด<br><b>ตำบล:</b> บางอ้อ</div>`)[0];
+                popup_37ddf43e1776f2f2501fd444a8100b38.setContent(html_78c14df7352a7cc3bd6e0739b4d007e0);
+            
+        
+
+        marker_c68905dc182aef8af90ed8710c4ed847.bindPopup(popup_37ddf43e1776f2f2501fd444a8100b38)
+        ;
+
+        
+    
+    
+            marker_cluster_c5a52aae061714511ae037602328985b.addTo(map_a6d5c6537ecff2fd4c64a965e9f0aed3);
+        
+</script>
+</html>

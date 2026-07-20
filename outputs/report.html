@@ -1,0 +1,26 @@
+<meta charset="utf-8"><title>ผลการจำแนกการใช้ที่ดิน อยุธยา</title>
+<style>
+ body{font-family:'Segoe UI',Tahoma,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#111}
+ h1{font-size:1.4rem} h2{font-size:1.1rem;margin-top:2rem}
+ table{border-collapse:collapse;margin:.5rem 0}
+ td,th{border:1px solid #d4d4d8;padding:.4rem .7rem;text-align:center}
+ th{background:#f4f4f5;font-weight:600}
+ .kpi{display:flex;gap:1rem;margin:1rem 0}
+ .kpi div{border:1px solid #d4d4d8;border-radius:8px;padding:.8rem 1.4rem}
+ .kpi b{display:block;font-size:1.6rem;color:#2563eb}
+ .pa{background:#fafafa;font-variant-numeric:tabular-nums}
+ .bar{width:340px;padding:0} .bar div{height:18px;background:#2563eb}
+ small{color:#52525b}
+</style>
+<h1>ผลการจำแนกการใช้ที่ดิน 4 ประเภท — อยุธยา</h1>
+<small>Sentinel-2 2024-11-01 ถึง 2025-05-01 · Random Forest 100 ต้น ·
+seed 42 · train 578 / test 222</small>
+<div class="kpi">
+  <div>Overall Accuracy<b>0.644</b></div>
+  <div>Kappa<b>0.525</b></div>
+</div>
+<h2>Confusion Matrix <small>(แถว = ค่าจริง, คอลัมน์ = ค่าทำนาย)</small></h2>
+<table><tr><th></th><th>water</th><th>urban</th><th>agriculture</th><th>trees</th><th class="pa">Recall</th></tr>
+<tr><th>water</th><td style="background:rgba(37,99,235,0.805);color:#fff;border:2px solid #16a34a;">33</td><td style="background:rgba(37,99,235,0.049);color:#111;">2</td><td style="background:rgba(37,99,235,0.244);color:#111;">10</td><td style="background:rgba(37,99,235,0.195);color:#111;">8</td><td class='pa'>0.623</td></tr><tr><th>urban</th><td style="background:rgba(37,99,235,0.098);color:#111;">4</td><td style="background:rgba(37,99,235,1.000);color:#fff;border:2px solid #16a34a;">41</td><td style="background:rgba(37,99,235,0.049);color:#111;">2</td><td style="background:rgba(37,99,235,0.171);color:#111;">7</td><td class='pa'>0.759</td></tr><tr><th>agriculture</th><td style="background:rgba(37,99,235,0.122);color:#111;">5</td><td style="background:rgba(37,99,235,0.146);color:#111;">6</td><td style="background:rgba(37,99,235,0.902);color:#fff;border:2px solid #16a34a;">37</td><td style="background:rgba(37,99,235,0.293);color:#111;">12</td><td class='pa'>0.617</td></tr><tr><th>trees</th><td style="background:rgba(37,99,235,0.098);color:#111;">4</td><td style="background:rgba(37,99,235,0.244);color:#111;">10</td><td style="background:rgba(37,99,235,0.220);color:#111;">9</td><td style="background:rgba(37,99,235,0.780);color:#fff;border:2px solid #16a34a;">32</td><td class='pa'>0.582</td></tr></table>
+<h2>Variable Importance</h2>
+<table><tr><th>B12</th><td class='bar'><div style='width:100.0%'></div></td><td class='pa'>0.1688</td></tr><tr><th>B11</th><td class='bar'><div style='width:87.4%'></div></td><td class='pa'>0.1476</td></tr><tr><th>B2</th><td class='bar'><div style='width:68.2%'></div></td><td class='pa'>0.1151</td></tr><tr><th>B8</th><td class='bar'><div style='width:64.7%'></div></td><td class='pa'>0.1092</td></tr><tr><th>B4</th><td class='bar'><div style='width:55.7%'></div></td><td class='pa'>0.0940</td></tr><tr><th>NDWI</th><td class='bar'><div style='width:51.5%'></div></td><td class='pa'>0.0869</td></tr><tr><th>B3</th><td class='bar'><div style='width:46.6%'></div></td><td class='pa'>0.0786</td></tr><tr><th>EVI</th><td class='bar'><div style='width:40.9%'></div></td><td class='pa'>0.0690</td></tr><tr><th>NDBI</th><td class='bar'><div style='width:39.3%'></div></td><td class='pa'>0.0664</td></tr><tr><th>NDVI</th><td class='bar'><div style='width:38.1%'></div></td><td class='pa'>0.0643</td></tr></table>

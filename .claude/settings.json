@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(try { \\(Get-Command winget -ErrorAction Stop\\).Source; Write-Output \"winget available\" } catch { Write-Output \"winget NOT available\" })",
+      "PowerShell(winget install --id Google.CloudSDK -e --accept-source-agreements --accept-package-agreements --disable-interactivity 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\USER\\\\AppData\\\\Local\\\\Google\\\\Cloud SDK\\\\google-cloud-sdk\\\\bin\\\\gcloud.cmd\" auth application-default login --quiet 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\USER\\\\AppData\\\\Local\\\\Google\\\\Cloud SDK\\\\google-cloud-sdk\\\\bin\\\\gcloud.cmd\" auth application-default set-quota-project ee-aum121236 --quiet 2>&1)"
+    ]
+  }
+}

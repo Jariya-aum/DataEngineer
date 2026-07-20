@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(python -c \"import google.cloud.bigquery; print\\('bigquery OK'\\)\" 2>&1)",
+      "PowerShell(python -c \"import folium; print\\('folium OK'\\)\" 2>&1)",
+      "PowerShell(python -m pip install --quiet --upgrade --force-reinstall numpy 2>&1)",
+      "PowerShell(python -m pip install --quiet google-cloud-bigquery 2>&1)",
+      "PowerShell(python -c \"import numpy; print\\('numpy', numpy.__version__\\)\" 2>&1)",
+      "PowerShell(python -c \"from google.cloud import bigquery; print\\('bigquery OK'\\)\" 2>&1)"
+    ]
+  }
+}

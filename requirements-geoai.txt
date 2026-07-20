@@ -1,0 +1,6 @@
+earthengine-api>=1.7,<2
+scikit-learn>=1.9,<2
+rasterio>=1.5,<2
+pyproj>=3.7,<4
+matplotlib>=3.10
+joblib>=1.4
